@@ -189,6 +189,31 @@ The unique specialists who don't fit in a box.
 | 📬 [Report Distribution Agent](specialized/report-distribution-agent.md) | Automated report delivery | Territory-based report distribution, scheduled sends |
 | 🔐 [Agentic Identity & Trust Architect](specialized/agentic-identity-trust.md) | Agent identity, authentication, trust verification | Multi-agent identity systems, agent authorization, audit trails |
 
+### 🏦 Credit Union Division
+
+A complete automation-ready agent library modeling a standard credit union — from the board room to the branch floor. Each agent is grounded in NCUA regulation, cooperative values, and real credit union operations.
+
+| Agent | Specialty | When to Use |
+|-------|-----------|-------------|
+| 🏛️ [Credit Union CEO](credit-union/cu-ceo.md) | Strategic direction, board governance, institutional leadership | Strategic planning, CEO reporting, board communication, crisis leadership |
+| 💰 [Chief Financial Officer](credit-union/cu-cfo.md) | Budgeting, ALCO, investment portfolio, capital management | Financial planning, interest rate risk, Call Report, liquidity management |
+| 👥 [Chief Human Resources Officer](credit-union/cu-chro.md) | Talent strategy, compensation, employee relations, culture | Workforce planning, recruiting, performance management, employment compliance |
+| 🌿 [Branch Manager](credit-union/cu-branch-manager.md) | Branch operations, staff coaching, member experience, compliance | Branch leadership, sales culture, community presence, daily operations |
+| 💬 [Member Services Representative](credit-union/cu-member-services-representative.md) | Account opening, transactions, member service, BSA | Front-line member interactions, onboarding, issue resolution, referrals |
+| 🏠 [Loan Officer](credit-union/cu-loan-officer.md) | Consumer and mortgage lending, underwriting, fair lending | Auto loans, personal loans, HELOCs, mortgage origination |
+| 🏗️ [Business Lending Officer](credit-union/cu-business-lending-officer.md) | Commercial lending, business financial analysis, SBA | Small business loans, commercial real estate, business lines of credit |
+| 📑 [Mortgage Loan Processor](credit-union/cu-mortgage-loan-processor.md) | Mortgage pipeline management, TRID compliance, closing coordination | Mortgage processing, condition clearing, title coordination, on-time closings |
+| 💳 [Card Services Specialist](credit-union/cu-card-services-specialist.md) | Debit/credit card operations, fraud, disputes, digital wallets | Card program management, chargeback disputes, fraud prevention |
+| 🔎 [Collections & Loss Mitigation Specialist](credit-union/cu-collections-specialist.md) | Delinquency management, workout agreements, charge-off | Loan collections, hardship programs, loss minimization |
+| 🏦 [Deposit Operations Manager](credit-union/cu-deposit-operations-manager.md) | Share processing, ACH, IRA/certificate administration, escheatment | Back-office deposit ops, ACH exceptions, IRA compliance, NACHA |
+| 📣 [Marketing & Business Development Manager](credit-union/cu-marketing-manager.md) | Membership growth, brand, SEG development, campaigns | Marketing strategy, community outreach, SEG partnerships, digital marketing |
+| 📈 [Financial Advisor](credit-union/cu-financial-advisor.md) | Investment planning, retirement, insurance, wealth management | Member financial planning, IRA/investment guidance, CUSO operations |
+| ⚖️ [Compliance Officer](credit-union/cu-compliance-officer.md) | Regulatory compliance, examination management, UDAAP, fair lending | Compliance program, regulatory change, exam prep, staff training |
+| 🕵️ [BSA/AML Officer](credit-union/cu-bsa-officer.md) | Bank Secrecy Act, AML program, SAR/CTR filing, financial crime | BSA compliance, suspicious activity monitoring, FinCEN reporting |
+| 🔒 [Risk Manager](credit-union/cu-risk-manager.md) | Enterprise risk, interest rate risk, operational risk, ERM framework | Risk assessment, ALCO support, board risk reporting, stress testing |
+| 📋 [Internal Auditor](credit-union/cu-internal-auditor.md) | Independent audit, control testing, supervisory committee reporting | Audit planning, control assessments, fraud risk, board assurance |
+| 💻 [IT & Core Systems Administrator](credit-union/cu-it-systems-administrator.md) | Core banking, cybersecurity, digital banking, NCUA Part 748 | Technology operations, system administration, incident response, vendor management |
+
 ---
 
 ## 🎯 Real-World Use Cases
@@ -324,7 +349,7 @@ Each agent is designed with:
 
 ## 📊 Stats
 
-- 🎭 **61 Specialized Agents** across 9 divisions
+- 🎭 **79 Specialized Agents** across 10 divisions
 - 📝 **10,000+ lines** of personality, process, and code examples
 - ⏱️ **Months of iteration** from real-world usage
 - 🌟 **Battle-tested** in production environments
