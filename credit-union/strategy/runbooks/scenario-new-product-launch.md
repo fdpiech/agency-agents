@@ -28,7 +28,7 @@ The credit union is launching a new product — a new loan product, deposit acco
 | **CFO** | Financial modeling, pricing, ALCO review |
 | **Compliance Officer** | Regulatory review, disclosure development, UDAAP compliance |
 | **Marketing Manager** | Product positioning, launch campaign, member communications |
-| **IT Systems Administrator** | Core system configuration, digital platform integration |
+| **Core Systems Administrator** | Core system configuration, digital platform integration |
 
 ### Product Support Team
 | Agent | Role |
@@ -79,7 +79,7 @@ WEEK 3: Product Design Finalization
 ├── Loan Officer (if loan): Underwriting criteria — eligibility, DTI, LTV, exceptions
 ├── Deposit Operations Manager (if deposit): Account structure, rate tiers, penalties
 ├── Card Services Specialist (if card): Card network selection, program terms, fraud controls
-├── IT Systems Administrator: Core system configuration feasibility assessment
+├── Core Systems Administrator: Core system configuration feasibility assessment
 └── Risk Manager: Stress test on financial projections — base, adverse, severely adverse scenarios
 
 WEEK 4: Board Approval Package
@@ -98,7 +98,7 @@ WEEK 4: Board Approval Package
 
 ```
 WEEK 5-6: Systems and Procedures
-├── IT Systems Administrator: Core system product configuration
+├── Core Systems Administrator: Core system product configuration
 │   ├── Set up product codes, rate tables, fee schedules
 │   ├── Configure required disclosure document generation
 │   ├── Configure reporting and monitoring fields
@@ -144,7 +144,7 @@ WEEK 11: Internal Audit Pre-Launch Review
 └── Internal Auditor: Pre-launch review report issued to CEO and Compliance Officer
 
 WEEK 12: Final Readiness Gate
-├── IT Systems Administrator: Production environment tested — all product workflows
+├── Core Systems Administrator: Production environment tested — all product workflows
 ├── Compliance Officer: Final disclosure review — final version approved
 ├── Branch Manager: Branch readiness confirmed — staff trained and prepared
 ├── Marketing Manager: All launch materials printed, approved, and ready
@@ -156,7 +156,7 @@ WEEK 12: Final Readiness Gate
 
 ```
 LAUNCH DAY
-├── IT Systems Administrator: Activate product in core system
+├── Core Systems Administrator: Activate product in core system
 ├── Marketing Manager: Launch campaign activated (email, branch materials, website)
 ├── Branch Manager: Staff briefing — product is live; member questions expected
 ├── Member Services Representative: Begin accepting applications / opening accounts
@@ -167,7 +167,7 @@ WEEKS 13-16: Post-Launch Monitoring
 ├── Loan Officer / Deposit Operations Manager: Application/opening volume tracking
 ├── Compliance Officer: Monitor member complaints — any UDAP concerns?
 ├── BSA Officer: Monitor transaction patterns — any AML red flags in new product?
-├── IT Systems Administrator: System performance monitoring — errors, exceptions
+├── Core Systems Administrator: System performance monitoring — errors, exceptions
 └── Marketing Manager: Campaign performance — acquisition cost, conversion rate
 
 POST-LAUNCH BOARD REPORT (Week 16)
@@ -220,7 +220,7 @@ POST-LAUNCH BOARD REPORT (Week 16)
 | 2 | Regulatory compliance assessment complete — no blocking issues | Compliance Officer | ☐ |
 | 3 | All required disclosures drafted and approved by Compliance Officer | Compliance Officer | ☐ |
 | 4 | UDAP/UDAAP review of all marketing materials complete | Compliance Officer | ☐ |
-| 5 | Core system configuration tested end-to-end in test environment | IT Systems Admin | ☐ |
+| 5 | Core system configuration tested end-to-end in test environment | Core Systems Administrator | ☐ |
 | 6 | BSA/AML risk assessment for new product complete | BSA Officer | ☐ |
 | 7 | Staff training 100% complete — all member-facing roles | CHRO + Branch Manager | ☐ |
 | 8 | Internal Auditor pre-launch review complete — no blocking findings | Internal Auditor | ☐ |
@@ -242,9 +242,9 @@ POST-LAUNCH BOARD REPORT (Week 16)
 |------|-------|-----------|
 | UDAP violation in marketing materials | Compliance Officer | Legal review before printing; no "free" or "guaranteed" without documentation |
 | Disclosure inaccuracy discovered post-launch | Compliance Officer | Compliance officer approval required on final production versions |
-| Core system configuration error causes incorrect rates or fees | IT Systems Admin | End-to-end testing in test environment before production |
+| Core system configuration error causes incorrect rates or fees | Core Systems Administrator | End-to-end testing in test environment before production |
 | Staff cannot explain product — member confusion | CHRO + Branch Manager | Training before launch, not same day |
-| Volume exceeds capacity — service degradation | CFO + IT Systems Admin | Growth guardrails in first 30 days; monitor daily |
+| Volume exceeds capacity — service degradation | CFO + Core Systems Administrator + IT Infrastructure Engineer | Growth guardrails in first 30 days; monitor daily |
 | AML patterns unexpected in new member segment | BSA Officer | Monthly review of transaction patterns in first 90 days |
 
 ---

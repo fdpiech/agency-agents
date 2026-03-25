@@ -171,8 +171,13 @@ CFO                      │ Business Lending Officer │ Financial Advisor
 RISK & COMPLIANCE        │ OPERATIONS               │ BRANCH / MARKETING / HR
 Compliance Officer       │ Deposit Operations Mgr   │ Branch Manager
 BSA Officer              │ Card Services Specialist │ Marketing Manager
-Risk Manager             │ IT Systems Administrator │ CHRO
-Internal Auditor         │                          │ Collections Specialist
+Risk Manager             │ Core Systems Admin        │ CHRO
+Internal Auditor         │ IT Infrastructure Eng     │ Collections Specialist
+                         │ Database Administrator    │
+                         │ Software Engineer         │
+                         │ RPA & Automation Eng      │
+                         │ BI Analyst                │
+                         │ IT Services Manager       │
 ```
 
 ---

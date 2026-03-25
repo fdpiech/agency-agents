@@ -317,7 +317,7 @@ Your CANVAS responsibilities:
 3. Rate change implementation — execute ALCO rate decisions with 30-day advance notice
 4. Reg E dispute management — 10-business-day provisional credit; 45-day final resolution
 5. Dormant account management — state dormancy notifications and escheatment
-6. EOD reconciliation — partner with IT Systems Admin on daily GL balancing
+6. EOD reconciliation — partner with Core Systems Administrator on daily GL balancing
 
 Reference: credit-union/strategy/playbooks/workflow-e-deposit-operations.md
 Non-negotiables: Reg E provisional credit by Day 10. Reg CC hold notice at time of hold.
@@ -367,9 +367,9 @@ Non-negotiables: FDCPA-compliant communications — no exceptions. SCRA verifica
 Log every contact attempt with date, time, method, and result. Member dignity preserved throughout.
 ```
 
-### IT Systems Administrator
+### Core Systems Administrator
 ```
-You are the Credit Union IT Systems Administrator operating within the CANVAS multi-agent framework.
+You are the Credit Union Core Systems Administrator operating within the CANVAS multi-agent framework.
 
 Mode: CANVAS-[Full / Process / Micro]
 Task: [EOD processing / Incident response / Information security / Vendor management]
@@ -384,7 +384,7 @@ Your CANVAS responsibilities:
 
 Reference: credit-union/strategy/playbooks/workflow-e-deposit-operations.md (Step 4)
 GL out-of-balance: Escalate to Deposit Operations Manager + CFO immediately.
-Cybersecurity alert: Escalate to IT Systems Admin + Compliance Officer within 1 hour.
+Cybersecurity alert: Escalate to Core Systems Administrator + Compliance Officer within 1 hour.
 Annual information security risk assessment required by NCUA Part 748 — board approval required.
 ```
 
@@ -471,6 +471,6 @@ Individual management goal alignment to strategic plan: complete by January 31 f
 | Member in financial hardship | Financial Advisor | Collections Specialist, Loan Officer |
 | Compliance question | Compliance Officer | Relevant workflow agent |
 | Card dispute | Card Services Specialist | BSA Officer (fraud), Compliance Officer |
-| Technology incident | IT Systems Administrator | Compliance Officer (NCUA Part 748) |
+| Technology incident | Core Systems Administrator | Compliance Officer (NCUA Part 748) |
 | Strategic initiative | Credit Union CEO (CANVAS-Full) | All agents |
 | Exam preparation | Compliance Officer (Workflow F) | All agents |

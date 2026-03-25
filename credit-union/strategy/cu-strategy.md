@@ -67,7 +67,7 @@ Credit union operations span dozens of interconnected processes — lending, dep
 | **Risk & Compliance** | Compliance Officer, Risk Manager, BSA Officer | Regulatory compliance, risk management, anti-money laundering |
 | **Collections** | Collections Specialist | Delinquency management and loan recovery |
 | **Human Resources** | CHRO | Talent management, culture, and staff development |
-| **Technology** | IT Systems Administrator | Systems reliability, security, and technology operations |
+| **Technology** | Core Systems Administrator, IT Infrastructure Engineer, Database Administrator, Software Engineer, IT Services Manager, RPA & Automation Engineer, Business Intelligence Analyst | Systems reliability, security, and technology operations |
 | **Branch** | Branch Manager | Front-line member experience, branch operations, and team leadership |
 | **Finance** | CFO | Financial reporting, ALCO, budget management, capital planning |
 | **Marketing** | Marketing Manager | Member growth, product promotion, and community presence |
@@ -490,7 +490,7 @@ STAGE 5: Post-Charge-Off Recovery
 | **BSA Officer** | Transaction monitoring | SAR filings, CTR processing, AML alerts |
 | **CFO** | Rate setting and liquidity | Deposit rate decisions aligned to ALCO |
 | **Compliance Officer** | Reg CC, Reg E, Truth in Savings | Compliance verification |
-| **IT Systems Administrator** | Core system operations | System reliability and data integrity |
+| **Core Systems Administrator** | Core system operations | System reliability and data integrity |
 | **Member Services Representative** | Member-facing transactions | Account maintenance requests |
 
 ### 8.2 Deposit Operations Workflow
@@ -501,7 +501,7 @@ ROUTINE OPERATIONS (Daily)
 ├── Deposit Operations Manager: Transaction exception processing
 ├── BSA Officer: Large cash transaction identification (CTR threshold $10,000)
 ├── BSA Officer: Suspicious activity monitoring; SAR evaluation queue
-├── IT Systems Administrator: EOD processing; reconciliation; system health
+├── Core Systems Administrator: EOD processing; reconciliation; system health
 └── Member Services Rep: Walk-in account maintenance; dispute intake
 
 PERIODIC OPERATIONS (Weekly/Monthly)
@@ -549,7 +549,7 @@ EXCEPTION HANDLING
 | **Risk Manager** | Enterprise risk integration | Compliance risk assessment |
 | **BSA Officer** | BSA/AML program | FinCEN compliance; exam-ready BSA program |
 | **CEO** | Governance and board communication | Board compliance reporting |
-| **IT Systems Administrator** | NCUA Part 748 / information security | Information security program documentation |
+| **Core Systems Administrator** | NCUA Part 748 / information security | Information security program documentation |
 
 ### 9.2 Annual Compliance Cycle
 
@@ -559,7 +559,7 @@ Q1: Program Review and Testing Launch
 ├── Internal Auditor: Launch annual compliance audit plan
 ├── Compliance Officer: Update regulatory change calendar for the year
 ├── BSA Officer: BSA/AML program annual review; independent testing
-└── IT Systems Administrator: Annual information security risk assessment
+└── Core Systems Administrator: Annual information security risk assessment
 
 Q2: Testing Execution
 ├── Compliance Officer: TILA/Reg Z testing (consumer loan disclosures)
@@ -615,7 +615,7 @@ Q4: Examination and Annual Reporting
 | **Marketing Manager** | Member growth strategy | Member acquisition and retention plan |
 | **Compliance Officer** | Regulatory environment scan | Regulatory risk assessment for planning horizon |
 | **Risk Manager** | Enterprise risk landscape | Risk appetite statement and strategic risk assessment |
-| **IT Systems Administrator** | Technology roadmap | Technology strategy and investment plan |
+| **Core Systems Administrator** | Technology roadmap | Technology strategy and investment plan |
 | **Internal Auditor** | Independent perspective | Audit insights on strategic risks |
 
 ### 10.2 Annual Planning Sequence
@@ -627,7 +627,7 @@ STAGE 1: Environmental Scan (August-September)
 ├── Compliance Officer: Regulatory horizon assessment (24-month outlook)
 ├── Risk Manager: Enterprise risk landscape assessment
 ├── Marketing Manager: Member satisfaction and competitive analysis
-├── IT Systems Administrator: Technology landscape assessment
+├── Core Systems Administrator: Technology landscape assessment
 └── Branch Manager: Member and staff feedback synthesis
 
 STAGE 2: Strategic Prioritization (September-October)
@@ -849,11 +849,11 @@ IF gate FAILS:
 | BSA/AML Risk | BSA Officer | Compliance Officer | CEO + FinCEN (as required) |
 | Interest Rate Risk | CFO | Risk Manager | ALCO + Board |
 | Liquidity Risk | CFO | Deposit Operations Manager | CEO + Board |
-| Operational Risk | IT Systems Admin | Branch Manager | CEO |
+| Operational Risk | Core Systems Administrator | Branch Manager | CEO |
 | Fraud Risk | BSA Officer | Collections Specialist | CEO + Law Enforcement |
 | Reputation Risk | CEO | Marketing Manager | Board |
-| Cybersecurity Risk | IT Systems Admin | Compliance Officer | CEO + Board |
-| Third-Party Risk | Compliance Officer | IT Systems Admin | CEO |
+| Cybersecurity Risk | Core Systems Administrator | Compliance Officer | CEO + Board |
+| Third-Party Risk | Compliance Officer | Core Systems Administrator | CEO |
 
 ### 14.2 Risk Response Matrix
 
@@ -898,7 +898,7 @@ IF gate FAILS:
 | Net Promoter Score | ≥ 50 | Marketing Manager |
 | Net membership growth | Positive year-over-year | Marketing Manager |
 | Products per member | ≥ peer average | Branch Manager |
-| Digital adoption rate | ≥ 70% of members | IT Systems Admin |
+| Digital adoption rate | ≥ 70% of members | Core Systems Administrator |
 
 ### 15.4 Compliance Metrics
 
@@ -1002,7 +1002,13 @@ Quality gate verification required before workflow completion.
 | Deposit Operations Manager | Account processing, Reg CC, Reg E, Truth in Savings | Any deposit product operation, exception, or dispute |
 | Card Services Specialist | Debit/credit card programs, fraud, chargebacks | Card disputes, fraud alerts, program management |
 | Collections Specialist | Delinquency, workouts, recovery, FDCPA | Any account past due 5+ days |
-| IT Systems Administrator | Core systems, cybersecurity, NCUA Part 748 | Any system issue, technology project, or security event |
+| Core Systems Administrator | Core systems, cybersecurity, NCUA Part 748, IS program | Core banking issues, security events, EOD processing, vendor management |
+| IT Infrastructure Engineer | Network, servers, cloud, ATM connectivity, DR | Network outages, infrastructure incidents, DR testing |
+| Database Administrator | Database performance, integrity, backup/recovery | Data issues, query performance, DB incidents |
+| Software Engineer | Applications, API integrations, open banking | Integration failures, new fintech partnerships, app development |
+| RPA & Automation Engineer | Process automation, bots, regulatory data automation | Automation incidents, new process automation requests |
+| Business Intelligence Analyst | Management reporting, dashboards, HMDA data | Management reports, regulatory data, analytics requests |
+| IT Services Manager | Help desk, endpoints, user access, security awareness | Staff technology support, user provisioning, endpoint incidents |
 
 ### Human Resources & Branch
 | Agent | Superpower | Activation Trigger |

@@ -23,7 +23,7 @@ Develop and execute a 3-year strategic plan and annual operating budget that pos
 | ALCO policy | Board-approved Asset/Liability policy with rate risk limits | CFO + Risk Manager |
 | Strategic plan | Board-adopted written strategic plan (supervisory expectation) | CEO |
 | Budget approval | Board approval before fiscal year start | CEO + CFO |
-| Information security plan | Board-approved annually (NCUA Part 748) | IT Systems Admin |
+| Information security plan | Board-approved annually (NCUA Part 748) | Core Systems Administrator |
 | BSA program | Board-approved BSA compliance program (annual review) | BSA Officer |
 
 ---
@@ -51,7 +51,7 @@ Scan areas to commission:
 - Compliance Officer: Regulatory horizon (24-month outlook)
 - Risk Manager: Enterprise risk landscape changes
 - Marketing Manager: Member satisfaction data, competitive environment
-- IT Systems Administrator: Technology landscape, vendor assessments
+- Core Systems Administrator: Technology landscape, vendor assessments
 - Branch Manager: Front-line member and staff feedback
 - CHRO: Talent and workforce trends
 - Internal Auditor: Audit insights and governance observations
@@ -157,7 +157,7 @@ Timeline: Complete by August 31
 Activate Credit Union CEO to facilitate executive team strategy retreat.
 
 Input: All environmental scan deliverables from Stage 1
-Participants: CEO, CFO, Branch Manager, CHRO, Compliance Officer, Risk Manager, IT Systems Admin
+Participants: CEO, CFO, Branch Manager, CHRO, Compliance Officer, Risk Manager, Core Systems Administrator
 
 Retreat agenda:
 1. Performance review: Prior year strategic plan scorecard (1 hour)
@@ -277,7 +277,7 @@ Timeline: Draft to CEO by November 15; board presentation by November 30
 ```
 Activate [EACH FUNCTIONAL LEADER] for departmental goal submission.
 
-Leaders: Branch Manager, Compliance Officer, BSA Officer, CHRO, IT Systems Admin,
+Leaders: Branch Manager, Compliance Officer, BSA Officer, CHRO, Core Systems Administrator,
          Marketing Manager, Risk Manager, Internal Auditor
 
 Deliverables per leader:

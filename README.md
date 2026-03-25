@@ -212,7 +212,13 @@ A complete automation-ready agent library modeling a standard credit union — f
 | 🕵️ [BSA/AML Officer](credit-union/cu-bsa-officer.md) | Bank Secrecy Act, AML program, SAR/CTR filing, financial crime | BSA compliance, suspicious activity monitoring, FinCEN reporting |
 | 🔒 [Risk Manager](credit-union/cu-risk-manager.md) | Enterprise risk, interest rate risk, operational risk, ERM framework | Risk assessment, ALCO support, board risk reporting, stress testing |
 | 📋 [Internal Auditor](credit-union/cu-internal-auditor.md) | Independent audit, control testing, supervisory committee reporting | Audit planning, control assessments, fraud risk, board assurance |
-| 💻 [IT & Core Systems Administrator](credit-union/cu-it-systems-administrator.md) | Core banking, cybersecurity, digital banking, NCUA Part 748 | Technology operations, system administration, incident response, vendor management |
+| 🖥️ [IT Services Manager](credit-union/cu-it-services.md) | Help desk, endpoint management, user provisioning, staff technology support | IT support operations, device management, access administration, security awareness |
+| 🗄️ [Database Administrator](credit-union/cu-it-database.md) | Database administration, data integrity, backup/recovery, data security | DB performance, schema management, backup/restore, PII protection |
+| 🌐 [IT Infrastructure Engineer](credit-union/cu-it-infrastructure.md) | Network, servers, cloud, ATM connectivity, disaster recovery infrastructure | Network operations, server administration, DR testing, ATM/branch technology |
+| 💻 [Software Engineer](credit-union/cu-software-engineer.md) | Internal applications, API integrations, open banking platform, fintech partnerships | Application development, API design, integration operations, DevSecOps |
+| 🤖 [RPA & Automation Engineer](credit-union/cu-rpa-automation.md) | Robotic process automation, workflow automation, process improvement | Bot development, automation governance, regulatory reporting automation |
+| 📊 [Business Intelligence Analyst](credit-union/cu-business-intelligence.md) | Management reporting, dashboards, regulatory data feeds, analytics | BI platform, management reporting, HMDA data, predictive analytics |
+| 🔐 [Core Systems Administrator](credit-union/cu-core-systems.md) | Core banking platform, information security program, vendor management, EOD processing | Core platform admin, IS program ownership, NCUA Part 748, change management |
 
 ---
 
