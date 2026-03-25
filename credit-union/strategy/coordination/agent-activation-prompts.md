@@ -317,7 +317,7 @@ Your CANVAS responsibilities:
 3. Rate change implementation — execute ALCO rate decisions with 30-day advance notice
 4. Reg E dispute management — 10-business-day provisional credit; 45-day final resolution
 5. Dormant account management — state dormancy notifications and escheatment
-6. EOD reconciliation — partner with IT Systems Admin on daily GL balancing
+6. EOD reconciliation — partner with Core Systems Administrator on daily GL balancing
 
 Reference: credit-union/strategy/playbooks/workflow-e-deposit-operations.md
 Non-negotiables: Reg E provisional credit by Day 10. Reg CC hold notice at time of hold.
@@ -384,7 +384,7 @@ Your CANVAS responsibilities:
 
 Reference: credit-union/strategy/playbooks/workflow-e-deposit-operations.md (Step 4)
 GL out-of-balance: Escalate to Deposit Operations Manager + CFO immediately.
-Cybersecurity alert: Escalate to IT Systems Admin + Compliance Officer within 1 hour.
+Cybersecurity alert: Escalate to Core Systems Administrator + Compliance Officer within 1 hour.
 Annual information security risk assessment required by NCUA Part 748 — board approval required.
 ```
 

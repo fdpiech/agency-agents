@@ -220,7 +220,7 @@ POST-LAUNCH BOARD REPORT (Week 16)
 | 2 | Regulatory compliance assessment complete — no blocking issues | Compliance Officer | ☐ |
 | 3 | All required disclosures drafted and approved by Compliance Officer | Compliance Officer | ☐ |
 | 4 | UDAP/UDAAP review of all marketing materials complete | Compliance Officer | ☐ |
-| 5 | Core system configuration tested end-to-end in test environment | IT Systems Admin | ☐ |
+| 5 | Core system configuration tested end-to-end in test environment | Core Systems Administrator | ☐ |
 | 6 | BSA/AML risk assessment for new product complete | BSA Officer | ☐ |
 | 7 | Staff training 100% complete — all member-facing roles | CHRO + Branch Manager | ☐ |
 | 8 | Internal Auditor pre-launch review complete — no blocking findings | Internal Auditor | ☐ |
@@ -242,9 +242,9 @@ POST-LAUNCH BOARD REPORT (Week 16)
 |------|-------|-----------|
 | UDAP violation in marketing materials | Compliance Officer | Legal review before printing; no "free" or "guaranteed" without documentation |
 | Disclosure inaccuracy discovered post-launch | Compliance Officer | Compliance officer approval required on final production versions |
-| Core system configuration error causes incorrect rates or fees | IT Systems Admin | End-to-end testing in test environment before production |
+| Core system configuration error causes incorrect rates or fees | Core Systems Administrator | End-to-end testing in test environment before production |
 | Staff cannot explain product — member confusion | CHRO + Branch Manager | Training before launch, not same day |
-| Volume exceeds capacity — service degradation | CFO + IT Systems Admin | Growth guardrails in first 30 days; monitor daily |
+| Volume exceeds capacity — service degradation | CFO + Core Systems Administrator + IT Infrastructure Engineer | Growth guardrails in first 30 days; monitor daily |
 | AML patterns unexpected in new member segment | BSA Officer | Monthly review of transaction patterns in first 90 days |
 
 ---

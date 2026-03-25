@@ -215,7 +215,7 @@ WEEK 16: Board Presentation and Filing
 | 4 | All document request items assembled and indexed | Compliance Officer | ☐ |
 | 5 | Staff compliance training at 100% completion | CHRO | ☐ |
 | 6 | Board briefed on examination scope and status | CEO | ☐ |
-| 7 | Information security risk assessment board-approved | IT Systems Admin | ☐ |
+| 7 | Information security risk assessment board-approved | Core Systems Administrator | ☐ |
 | 8 | HMDA LAR reconciled and accurate | Compliance Officer | ☐ |
 | 9 | Adverse action notices verified — timing and content | Compliance Officer | ☐ |
 | 10 | BSA program policy board-approved — current year | BSA Officer | ☐ |

@@ -128,7 +128,7 @@ EOD tasks:
 
 Core Systems Administrator escalation triggers:
 - Any GL out-of-balance → Deposit Operations Manager + CFO immediately
-- Any cybersecurity alert → IT Systems Admin + Compliance Officer within 1 hour
+- Any cybersecurity alert → Core Systems Administrator + Compliance Officer within 1 hour
 - Core system performance issue → Escalate per business continuity plan
 ```
 

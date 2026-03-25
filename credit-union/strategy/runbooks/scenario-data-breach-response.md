@@ -63,7 +63,7 @@ The credit union has experienced — or suspects it has experienced — a cybers
 | NCUA notification — if incident involves member data | NCUA Part 748, Appendix B; NCUA Final Rule (2023) | Compliance Officer | **72 hours** from discovery of a notifiable incident |
 | FinCEN SAR filing — if fraud or suspicious activity | BSA regulations | BSA Officer | Within 30 days of determining SAR warranted |
 | State data breach notification laws | State law (varies by state — typically 30-90 days from discovery) | Compliance Officer | Per applicable state law |
-| Card network notification | Visa/MC network rules | Card Services Specialist + IT Systems Admin | Within 24-72 hours per network rules |
+| Card network notification | Visa/MC network rules | Card Services Specialist + Core Systems Administrator | Within 24-72 hours per network rules |
 | Member notification | State law + GLBA Safeguards | Compliance Officer + CEO | Per state law — typically 30-60 days |
 | GLBA Safeguards / NCUA Part 748 incident log | 12 CFR 748 | Core Systems Administrator | Within 90 days — incident log updated |
 | Law enforcement referral | If criminal activity involved | CEO + Compliance Officer | Upon identification of criminal conduct |
@@ -408,20 +408,20 @@ Board actions required:
 
 | # | Criterion | Owner | Deadline | Status |
 |---|-----------|-------|---------|--------|
-| 1 | Incident declared and Core Systems Administrator activated | IT Systems Admin | Hour 0 | ☐ |
-| 2 | CEO and Compliance Officer notified | IT Systems Admin | Hour 1 | ☐ |
+| 1 | Incident declared and Core Systems Administrator activated | Core Systems Administrator | Hour 0 | ☐ |
+| 2 | CEO and Compliance Officer notified | Core Systems Administrator | Hour 1 | ☐ |
 | 3 | Cyber insurance carrier notified | CFO | Hour 4 | ☐ |
 | 4 | Legal counsel engaged (privilege) | CEO | Hour 4 | ☐ |
-| 5 | Evidence preserved — forensic imaging before remediation | IT Systems Admin | Hour 12 | ☐ |
+| 5 | Evidence preserved — forensic imaging before remediation | Core Systems Administrator | Hour 12 | ☐ |
 | 6 | NCUA notification filed (if notifiable incident) | Compliance Officer | 72 hours from determination | ☐ |
 | 7 | Card network notification filed (if card data) | Card Services Specialist | Per network rules | ☐ |
 | 8 | Board Chair briefed — written summary | CEO | 72 hours | ☐ |
-| 9 | Scope determination complete — members affected confirmed | IT Systems Admin + Forensics | Day 14 | ☐ |
+| 9 | Scope determination complete — members affected confirmed | Core Systems Administrator + Forensics | Day 14 | ☐ |
 | 10 | Member notification letters mailed | Marketing Manager | Per state law deadline | ☐ |
 | 11 | Credit monitoring service available to affected members | CFO | With member notification | ☐ |
 | 12 | All applicable state AG notifications filed | Compliance Officer | Per state law deadline | ☐ |
-| 13 | System remediation and penetration test complete | IT Systems Admin | Day 60-90 | ☐ |
-| 14 | Updated information security risk assessment board-approved | IT Systems Admin | Day 90 | ☐ |
+| 13 | System remediation and penetration test complete | Core Systems Administrator | Day 60-90 | ☐ |
+| 14 | Updated information security risk assessment board-approved | Core Systems Administrator | Day 90 | ☐ |
 | 15 | Full board incident report presented | CEO | Within 90 days | ☐ |
 
 **Gate Keepers**: Core Systems Administrator (technical containment) + Compliance Officer (regulatory compliance) + CEO (member and board communication) — all three required at each gate decision

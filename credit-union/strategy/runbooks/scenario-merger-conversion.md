@@ -291,7 +291,7 @@ MONTH 16-18: Stabilization
 | Criterion | Threshold | Evidence Required |
 |-----------|-----------|-------------------|
 | All member-facing staff trained and confident | 100% training completion | CHRO training records |
-| Member account access functional | Online banking, mobile app, debit cards tested | IT Systems Admin test results |
+| Member account access functional | Online banking, mobile app, debit cards tested | Core Systems Administrator test results |
 | Branch workflows operational | All common transactions tested | Branch Manager sign-off |
 | Member communication delivered | Account number changes, access changes | Marketing Manager delivery log |
 
@@ -302,9 +302,9 @@ MONTH 16-18: Stabilization
 | Decision | Timing | Authority | Criteria |
 |----------|--------|-----------|---------|
 | Proceed with merger vs. walk away | Month 2 (due diligence complete) | Board | Due diligence findings support financial and compliance rationale |
-| Go/No-Go on conversion weekend | Sunday 6pm before go-live | CEO + IT Systems Admin | All quality gates passed |
-| Extend parallel processing period | If issues found in testing | CEO + IT Systems Admin | Data integrity or compliance concerns |
-| Rollback conversion | If critical failure post-go-live | CEO + IT Systems Admin | Member impact unacceptable; rollback plan pre-staged |
+| Go/No-Go on conversion weekend | Sunday 6pm before go-live | CEO + Core Systems Administrator | All quality gates passed |
+| Extend parallel processing period | If issues found in testing | CEO + Core Systems Administrator | Data integrity or compliance concerns |
+| Rollback conversion | If critical failure post-go-live | CEO + Core Systems Administrator | Member impact unacceptable; rollback plan pre-staged |
 | Delay merger close | If data migration fails | CEO + CFO | Member protection requires additional preparation |
 
 ---
@@ -316,7 +316,7 @@ MONTH 16-18: Stabilization
 | Data migration errors not caught until after go-live | Balance reconciliation is mandatory — not optional — before go-live |
 | Staff trained on system but not on procedures | Train on new workflows, not just new screens |
 | Compliance disclosures inaccurate in new system | Compliance Officer tests every disclosure template before production |
-| Members lose access to accounts on conversion weekend | IT Systems Admin tests all access channels; surge support staffing |
+| Members lose access to accounts on conversion weekend | Core Systems Administrator tests all access channels; surge support staffing |
 | BSA monitoring gaps during transition | BSA Officer validates AML monitoring active before go-live |
 | HMDA data capture fails silently | Mortgage team runs test applications before live mortgage originations |
 

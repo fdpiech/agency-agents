@@ -849,11 +849,11 @@ IF gate FAILS:
 | BSA/AML Risk | BSA Officer | Compliance Officer | CEO + FinCEN (as required) |
 | Interest Rate Risk | CFO | Risk Manager | ALCO + Board |
 | Liquidity Risk | CFO | Deposit Operations Manager | CEO + Board |
-| Operational Risk | IT Systems Admin | Branch Manager | CEO |
+| Operational Risk | Core Systems Administrator | Branch Manager | CEO |
 | Fraud Risk | BSA Officer | Collections Specialist | CEO + Law Enforcement |
 | Reputation Risk | CEO | Marketing Manager | Board |
-| Cybersecurity Risk | IT Systems Admin | Compliance Officer | CEO + Board |
-| Third-Party Risk | Compliance Officer | IT Systems Admin | CEO |
+| Cybersecurity Risk | Core Systems Administrator | Compliance Officer | CEO + Board |
+| Third-Party Risk | Compliance Officer | Core Systems Administrator | CEO |
 
 ### 14.2 Risk Response Matrix
 
@@ -898,7 +898,7 @@ IF gate FAILS:
 | Net Promoter Score | ≥ 50 | Marketing Manager |
 | Net membership growth | Positive year-over-year | Marketing Manager |
 | Products per member | ≥ peer average | Branch Manager |
-| Digital adoption rate | ≥ 70% of members | IT Systems Admin |
+| Digital adoption rate | ≥ 70% of members | Core Systems Administrator |
 
 ### 15.4 Compliance Metrics
 
