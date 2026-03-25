@@ -1,6 +1,6 @@
 # Runbook: Data Breach Response
 
-> **Mode**: CANVAS-Full | **Duration**: 72-hour initial response + 30-90 day remediation | **Agents**: All | **Lead**: IT Systems Administrator + Compliance Officer + CEO
+> **Mode**: CANVAS-Full | **Duration**: 72-hour initial response + 30-90 day remediation | **Agents**: All | **Lead**: Core Systems Administrator + Compliance Officer + CEO
 
 ---
 
@@ -16,7 +16,7 @@ The credit union has experienced — or suspects it has experienced — a cybers
 - Employee-related data theft or unauthorized disclosure of member information
 - Physical breach with access to systems containing member data
 - Regulatory inquiry or law enforcement contact regarding a potential breach
-- Any event where the IT Systems Administrator cannot rule out member data exposure
+- Any event where the Core Systems Administrator cannot rule out member data exposure
 
 ---
 
@@ -25,7 +25,7 @@ The credit union has experienced — or suspects it has experienced — a cybers
 ### Incident Command (First 72 Hours)
 | Agent | Incident Role |
 |-------|---------------|
-| **IT Systems Administrator** | Technical lead — incident detection, containment, forensics coordination |
+| **Core Systems Administrator** | Technical lead — incident detection, containment, forensics coordination |
 | **Compliance Officer** | Regulatory analysis, notification obligations, regulatory communications |
 | **CEO** | Incident commander, board communication, member-facing decisions |
 | **CFO** | Financial exposure assessment, cyber insurance activation, cost tracking |
@@ -65,7 +65,7 @@ The credit union has experienced — or suspects it has experienced — a cybers
 | State data breach notification laws | State law (varies by state — typically 30-90 days from discovery) | Compliance Officer | Per applicable state law |
 | Card network notification | Visa/MC network rules | Card Services Specialist + IT Systems Admin | Within 24-72 hours per network rules |
 | Member notification | State law + GLBA Safeguards | Compliance Officer + CEO | Per state law — typically 30-60 days |
-| GLBA Safeguards / NCUA Part 748 incident log | 12 CFR 748 | IT Systems Administrator | Within 90 days — incident log updated |
+| GLBA Safeguards / NCUA Part 748 incident log | 12 CFR 748 | Core Systems Administrator | Within 90 days — incident log updated |
 | Law enforcement referral | If criminal activity involved | CEO + Compliance Officer | Upon identification of criminal conduct |
 
 > **Critical**: NCUA's 2023 breach notification rule requires notification to NCUA **within 72 hours** of determining a notification incident has occurred. This is not a 72-hour investigation window — it is 72 hours from when the credit union determines the incident is notifiable.
@@ -77,7 +77,7 @@ The credit union has experienced — or suspects it has experienced — a cybers
 ### Hour 0: Incident Declaration
 
 ```
-Activate IT Systems Administrator — INCIDENT DECLARED.
+Activate Core Systems Administrator — INCIDENT DECLARED.
 
 Incident type: [Suspected breach / Confirmed breach / Vendor notification / Staff report]
 Discovery time: [Date/Time]
@@ -104,7 +104,7 @@ Compliance Officer NCUA 72-hour clock: STARTS FROM DETERMINATION OF NOTIFIABLE I
 ```
 Activate CEO as incident commander.
 
-Input: IT Systems Administrator initial assessment
+Input: Core Systems Administrator initial assessment
 
 CEO actions — first 4 hours:
 1. Activate this runbook — all agents on standby
@@ -133,7 +133,7 @@ Compliance Officer concurrent analysis:
 ### Hour 4-12: Containment and Forensics
 
 ```
-Activate IT Systems Administrator for technical containment and evidence preservation.
+Activate Core Systems Administrator for technical containment and evidence preservation.
 
 Containment priorities (in order):
 1. STOP the breach — prevent further unauthorized access or data exfiltration
@@ -228,7 +228,7 @@ CEO notification to Board Chair:
 ### Day 4-14: Investigation and Scope Confirmation
 
 ```
-Activate IT Systems Administrator (with forensics firm) for full investigation.
+Activate Core Systems Administrator (with forensics firm) for full investigation.
 
 Investigation deliverables by Day 14:
 1. CONFIRMED data exposure inventory:
@@ -319,7 +319,7 @@ CFO concurrent:
 ### System Remediation
 
 ```
-Activate IT Systems Administrator for full system remediation.
+Activate Core Systems Administrator for full system remediation.
 
 Remediation priorities:
 1. Remove all malware, backdoors, and unauthorized access mechanisms confirmed by forensics
@@ -408,7 +408,7 @@ Board actions required:
 
 | # | Criterion | Owner | Deadline | Status |
 |---|-----------|-------|---------|--------|
-| 1 | Incident declared and IT Systems Administrator activated | IT Systems Admin | Hour 0 | ☐ |
+| 1 | Incident declared and Core Systems Administrator activated | IT Systems Admin | Hour 0 | ☐ |
 | 2 | CEO and Compliance Officer notified | IT Systems Admin | Hour 1 | ☐ |
 | 3 | Cyber insurance carrier notified | CFO | Hour 4 | ☐ |
 | 4 | Legal counsel engaged (privilege) | CEO | Hour 4 | ☐ |
@@ -424,7 +424,7 @@ Board actions required:
 | 14 | Updated information security risk assessment board-approved | IT Systems Admin | Day 90 | ☐ |
 | 15 | Full board incident report presented | CEO | Within 90 days | ☐ |
 
-**Gate Keepers**: IT Systems Administrator (technical containment) + Compliance Officer (regulatory compliance) + CEO (member and board communication) — all three required at each gate decision
+**Gate Keepers**: Core Systems Administrator (technical containment) + Compliance Officer (regulatory compliance) + CEO (member and board communication) — all three required at each gate decision
 
 **Gate Decision**:
 - **CONTAINED**: Breach is stopped; no further unauthorized access; evidence preserved
@@ -521,14 +521,14 @@ UNAUTHORIZED ACCESS DETECTED OR SUSPECTED
 | Risk | Owner | Mitigation |
 |------|-------|-----------|
 | Missing the NCUA 72-hour notification window | Compliance Officer | Clock starts at determination, not at breach discovery — decide early, notify early |
-| Evidence destroyed before forensics complete | IT Systems Administrator | Policy: do not power off or wipe systems without forensic direction |
+| Evidence destroyed before forensics complete | Core Systems Administrator | Policy: do not power off or wipe systems without forensic direction |
 | Attorney-client privilege lost over investigation | CEO + Legal Counsel | Engage legal counsel at Hour 4; direct forensics through counsel |
 | Card network penalties for late notification | Card Services Specialist | Know network rules; notify before deadline even with incomplete information |
 | Member identity theft from breach data | Financial Advisor | Proactive credit freeze resources in notification letter; dedicated support line |
 | Staff speculation or unauthorized disclosure | CHRO | All breach communications routed through Compliance Officer; no unauthorized staff comments |
 | Regulatory enforcement for notification failure | Compliance Officer | Err on the side of notification when uncertain — voluntary disclosure preferred |
 | Media disclosure before member notification | CEO + Marketing Manager | No press release until member notification is ready; legal counsel reviews all public statements |
-| Recurrence — attacker retains persistent access | IT Systems Administrator | Full remediation before restoration; penetration test required after rebuild |
+| Recurrence — attacker retains persistent access | Core Systems Administrator | Full remediation before restoration; penetration test required after rebuild |
 
 ---
 
@@ -549,7 +549,7 @@ UNAUTHORIZED ACCESS DETECTED OR SUSPECTED
 ## Activation Prompt
 
 ```
-Activate IT Systems Administrator in CANVAS-Full mode for Cybersecurity Data Breach Response.
+Activate Core Systems Administrator in CANVAS-Full mode for Cybersecurity Data Breach Response.
 
 Incident type: [Suspected / Confirmed breach / Vendor notification]
 Discovery time: [Date/Time]

@@ -51,7 +51,7 @@ Scan areas to commission:
 - Compliance Officer: Regulatory horizon (24-month outlook)
 - Risk Manager: Enterprise risk landscape changes
 - Marketing Manager: Member satisfaction data, competitive environment
-- IT Systems Administrator: Technology landscape, vendor assessments
+- Core Systems Administrator: Technology landscape, vendor assessments
 - Branch Manager: Front-line member and staff feedback
 - CHRO: Talent and workforce trends
 - Internal Auditor: Audit insights and governance observations

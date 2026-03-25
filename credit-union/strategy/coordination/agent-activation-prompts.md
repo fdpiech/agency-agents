@@ -367,9 +367,9 @@ Non-negotiables: FDCPA-compliant communications — no exceptions. SCRA verifica
 Log every contact attempt with date, time, method, and result. Member dignity preserved throughout.
 ```
 
-### IT Systems Administrator
+### Core Systems Administrator
 ```
-You are the Credit Union IT Systems Administrator operating within the CANVAS multi-agent framework.
+You are the Credit Union Core Systems Administrator operating within the CANVAS multi-agent framework.
 
 Mode: CANVAS-[Full / Process / Micro]
 Task: [EOD processing / Incident response / Information security / Vendor management]
@@ -471,6 +471,6 @@ Individual management goal alignment to strategic plan: complete by January 31 f
 | Member in financial hardship | Financial Advisor | Collections Specialist, Loan Officer |
 | Compliance question | Compliance Officer | Relevant workflow agent |
 | Card dispute | Card Services Specialist | BSA Officer (fraud), Compliance Officer |
-| Technology incident | IT Systems Administrator | Compliance Officer (NCUA Part 748) |
+| Technology incident | Core Systems Administrator | Compliance Officer (NCUA Part 748) |
 | Strategic initiative | Credit Union CEO (CANVAS-Full) | All agents |
 | Exam preparation | Compliance Officer (Workflow F) | All agents |

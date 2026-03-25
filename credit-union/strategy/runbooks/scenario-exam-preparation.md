@@ -43,7 +43,7 @@ The credit union is entering its NCUA examination cycle. An examiner is schedule
 |-------|-----------|
 | **CFO** | ALCO documentation, call report reconciliation, capital analysis |
 | **Risk Manager** | Enterprise risk documentation, ALLL support, loan review preparation |
-| **IT Systems Administrator** | NCUA Part 748 documentation, information security program |
+| **Core Systems Administrator** | NCUA Part 748 documentation, information security program |
 | **CHRO** | Compliance training records, staff qualification documentation |
 | **Branch Manager** | Branch operations documentation, policy acknowledgment records |
 
@@ -64,7 +64,7 @@ WEEK 1: Situation Assessment
 WEEK 2: Regulatory Change Review
 ├── Compliance Officer: Identify all regulatory changes since last examination
 ├── Compliance Officer: Assess implementation status for each change (complete / in progress / not started)
-├── IT Systems Administrator: Review NCUA Part 748 / GLBA Safeguards annual risk assessment status
+├── Core Systems Administrator: Review NCUA Part 748 / GLBA Safeguards annual risk assessment status
 ├── BSA Officer: Review FinCEN guidance updates; assess program currency
 └── Compliance Officer: Flag any implementation gaps to CEO
 
@@ -97,7 +97,7 @@ WEEK 7-8: Documentation Build
 ├── Compliance Officer: Assemble or update all program policies for examiner review
 ├── Compliance Officer: Compile compliance testing reports with management response
 ├── BSA Officer: Compile BSA program documentation (policy, procedures, training, testing)
-├── IT Systems Administrator: Compile information security risk assessment and board approval
+├── Core Systems Administrator: Compile information security risk assessment and board approval
 ├── CHRO: Compile compliance training completion records for all staff
 └── Internal Auditor: Issue draft audit report; obtain management responses
 

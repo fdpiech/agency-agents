@@ -6,7 +6,7 @@
 
 ## 1. SITUATION OVERVIEW
 
-The credit union operates 18 specialized AI agents across 12 functional areas — lending, member services, deposits, BSA/AML, compliance, collections, finance, marketing, technology, human resources, branch operations, and internal audit. Individually, each agent delivers expert-level output. **Without coordination, they produce inconsistent member experiences, compliance gaps at handoff boundaries, and decisions that optimize one function at the expense of another.** CANVAS transforms this roster into an orchestrated operational network with defined workflows, compliance gates, and measurable outcomes grounded in cooperative values.
+The credit union operates 24 specialized AI agents across 12 functional areas — lending, member services, deposits, BSA/AML, compliance, collections, finance, marketing, technology, human resources, branch operations, and internal audit. The technology function is staffed by 7 scoped IT agents: Core Systems Administrator, IT Infrastructure Engineer, Database Administrator, Software Engineer, RPA & Automation Engineer, Business Intelligence Analyst, and IT Services Manager. Individually, each agent delivers expert-level output. **Without coordination, they produce inconsistent member experiences, compliance gaps at handoff boundaries, and decisions that optimize one function at the expense of another.** CANVAS transforms this roster into an orchestrated operational network with defined workflows, compliance gates, and measurable outcomes grounded in cooperative values.
 
 ## 2. KEY FINDINGS
 
@@ -32,7 +32,7 @@ The credit union operates 18 specialized AI agents across 12 functional areas �
 
 | Deliverable | Description |
 |-------------|-------------|
-| **Master Strategy** | 1,000+ line operational doctrine covering all 18 agents across 7 core workflows |
+| **Master Strategy** | 1,000+ line operational doctrine covering all 24 agents across 7 core workflows |
 | **Workflow Playbooks** (7) | Step-by-step activation sequences for every major credit union process with agent prompts, timelines, and compliance gates |
 | **Activation Prompts** | Ready-to-use prompt templates for every agent in every workflow role |
 | **Handoff Templates** (7) | Standardized formats for compliance exceptions, member hardship, loan decisions, exam handoffs, and escalations |
@@ -94,4 +94,4 @@ credit-union/strategy/
 
 ---
 
-*CANVAS: 18 Agents. 7 Workflows. One Unified Credit Union Strategy.*
+*CANVAS: 24 Agents. 7 Workflows. One Unified Credit Union Strategy.*

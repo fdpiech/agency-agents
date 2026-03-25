@@ -35,7 +35,7 @@ The credit union is undertaking a merger with another credit union (as either ac
 ### Operations Core Team
 | Agent | Role |
 |-------|------|
-| **IT Systems Administrator** | Core conversion lead, data migration, system integration, parallel processing |
+| **Core Systems Administrator** | Core conversion lead, data migration, system integration, parallel processing |
 | **Deposit Operations Manager** | Deposit account conversion, balance verification, member notification |
 | **Loan Officer** | Loan portfolio conversion, underwriting continuity during transition |
 | **Mortgage Loan Processor** | Mortgage portfolio conversion, HMDA continuity |
@@ -109,7 +109,7 @@ MONTHS 3-4: NCUA Application and Member Vote
 
 ```
 MONTH 4-5: Integration Blueprint
-├── IT Systems Administrator: Core system integration plan
+├── Core Systems Administrator: Core system integration plan
 │   ├── Which core system survives — evaluate both platforms
 │   ├── Data migration scope — member, loan, deposit, card data
 │   ├── Integration timeline with conversion date
@@ -143,15 +143,15 @@ MONTH 6-8: Member Communication and Retention
 
 ```
 MONTH 8-10: Systems Integration Execution
-├── IT Systems Administrator: Execute data migration (test environment first)
-├── IT Systems Administrator: Parallel processing period — both systems live
-├── IT Systems Administrator: Data validation — every account, every loan, every balance
+├── Core Systems Administrator: Execute data migration (test environment first)
+├── Core Systems Administrator: Parallel processing period — both systems live
+├── Core Systems Administrator: Data validation — every account, every loan, every balance
 ├── Internal Auditor: Independent data validation sign-off
 └── All agents: Testing in new combined environment before cutover
 
 MONTH 11-12: Legal Close and Post-Merger
 ├── CEO + CFO: Legal merger close — effective date
-├── IT Systems Administrator: Core cutover on conversion date
+├── Core Systems Administrator: Core cutover on conversion date
 ├── All agents: Day 1 operations on combined platform
 ├── Member Services Representative: Surge staffing for member inquiries Day 1-7
 ├── CFO: First combined financial reporting cycle
@@ -166,7 +166,7 @@ MONTH 11-12: Legal Close and Post-Merger
 
 ```
 MONTH 1-2: Vendor Evaluation
-├── IT Systems Administrator: Lead RFP process — functional requirements defined
+├── Core Systems Administrator: Lead RFP process — functional requirements defined
 ├── CFO: Total cost of ownership analysis for each vendor
 ├── Compliance Officer: Regulatory compliance features evaluation
 │   ├── TRID, TILA, Truth in Savings disclosure generation
@@ -178,7 +178,7 @@ MONTH 1-2: Vendor Evaluation
 
 MONTH 3: Contract Negotiation
 ├── CEO + CFO: Contract negotiation — implementation timeline, fees, SLAs, data ownership
-├── IT Systems Administrator: Technical specifications and data migration scope
+├── Core Systems Administrator: Technical specifications and data migration scope
 ├── Compliance Officer: Contract review for regulatory compliance obligations
 └── CEO: Board approval of final contract
 ```
@@ -187,14 +187,14 @@ MONTH 3: Contract Negotiation
 
 ```
 MONTHS 4-5: Project Structure
-├── IT Systems Administrator: Project lead and conversion manager
+├── Core Systems Administrator: Project lead and conversion manager
 ├── CEO: Executive sponsor; monthly status to board
 ├── CHRO: Training coordinator for all staff on new system
 ├── Each functional agent: Designated system champion for their area
 └── CFO: Conversion budget tracking and vendor milestone payments
 
 MONTHS 6-8: Data Mapping and Configuration
-├── IT Systems Administrator: Data mapping — old system fields to new system fields
+├── Core Systems Administrator: Data mapping — old system fields to new system fields
 │   ├── Member/account master data
 │   ├── Loan data — all products, all fields
 │   ├── Deposit data — all products, all fields
@@ -204,14 +204,14 @@ MONTHS 6-8: Data Mapping and Configuration
 ├── Loan Officer: Loan product reconfiguration in new system
 ├── Compliance Officer: Disclosure document configuration and accuracy testing
 ├── BSA Officer: AML monitoring and CTR/SAR workflow configuration
-└── IT Systems Administrator: Interfaces and integrations — card processor, ACH, Fed, SWIFT
+└── Core Systems Administrator: Interfaces and integrations — card processor, ACH, Fed, SWIFT
 ```
 
 ### Phase B-3: Testing and Training (Months 9-14)
 
 ```
 MONTHS 9-11: Parallel Testing
-├── IT Systems Administrator: Test environment configured with production data copy
+├── Core Systems Administrator: Test environment configured with production data copy
 ├── Each functional agent: Test their workflows in new system
 │   ├── Member Services Rep: Account opening, maintenance, Workflow A
 │   ├── Loan Officer: Loan origination, Workflow B
@@ -224,7 +224,7 @@ MONTHS 9-11: Parallel Testing
 
 MONTHS 12-14: Staff Training
 ├── CHRO: Training curriculum developed — role-based modules
-├── IT Systems Administrator: Train-the-trainer program with vendor
+├── Core Systems Administrator: Train-the-trainer program with vendor
 ├── Each functional lead: Train their teams
 ├── Branch Manager: Branch staff training — teller, MSR, loan officer workflows
 └── CHRO: 100% training completion required before go-live date
@@ -234,23 +234,23 @@ MONTHS 12-14: Staff Training
 
 ```
 CONVERSION WEEKEND
-├── IT Systems Administrator: Final data extract from old system — end-of-day Friday
-├── IT Systems Administrator: Data migration to new system — automated migration + manual validation
-├── IT Systems Administrator: Parallel run — both systems balanced
+├── Core Systems Administrator: Final data extract from old system — end-of-day Friday
+├── Core Systems Administrator: Data migration to new system — automated migration + manual validation
+├── Core Systems Administrator: Parallel run — both systems balanced
 ├── CFO + Deposit Operations Manager: Balance verification — every account, every GL
-├── IT Systems Administrator: Go/No-Go decision — Sunday 6pm before Monday live
+├── Core Systems Administrator: Go/No-Go decision — Sunday 6pm before Monday live
 └── Branch Manager: Staff briefing Sunday — new system live Monday morning
 
 FIRST WEEK POST-CONVERSION
-├── IT Systems Administrator: All-hands support — peak issue resolution period
+├── Core Systems Administrator: All-hands support — peak issue resolution period
 ├── Member Services Representative: Surge staffing — member inquiry volume will spike
 ├── Branch Manager: Branch managers on floor, not in offices — visible leadership
-├── IT Systems Administrator: Issue log — document every problem and resolution
+├── Core Systems Administrator: Issue log — document every problem and resolution
 ├── CFO: Daily GL reconciliation — catch any migration errors immediately
 └── Compliance Officer: Monitor for any disclosure or processing errors
 
 MONTH 16-18: Stabilization
-├── IT Systems Administrator: Issues resolved and documented; old system decommissioned
+├── Core Systems Administrator: Issues resolved and documented; old system decommissioned
 ├── Compliance Officer: Post-conversion compliance review — disclosures accurate in production
 ├── Internal Auditor: Post-conversion audit — data integrity validation
 ├── CFO: Conversion budget reconciliation — final cost vs. plan
@@ -262,7 +262,7 @@ MONTH 16-18: Stabilization
 ## Shared Quality Gates (Both Scenarios)
 
 ### Data Integrity Gate (Critical — No Exceptions)
-**Gate Keeper**: IT Systems Administrator + CFO + Internal Auditor
+**Gate Keeper**: Core Systems Administrator + CFO + Internal Auditor
 
 | Criterion | Threshold | Evidence Required |
 |-----------|-----------|-------------------|

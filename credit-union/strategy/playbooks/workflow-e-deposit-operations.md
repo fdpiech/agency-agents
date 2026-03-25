@@ -24,7 +24,7 @@ Maintain accurate, compliant deposit accounts across all transaction types — a
 | Truth in Savings / Reg DD | Accurate disclosure of rates, fees, and terms | Deposit Operations Manager + Compliance Officer |
 | BSA/AML — CTR | Currency Transaction Reports for cash ≥ $10,000 | BSA Officer (filed within 15 days) |
 | BSA/AML — SAR | Suspicious Activity Reports | BSA Officer (decision within 30 days of trigger) |
-| NCUA Part 748 | Information security and privacy | IT Systems Administrator |
+| NCUA Part 748 | Information security and privacy | Core Systems Administrator |
 | State unclaimed property law | Dormant account escheatment | Deposit Operations Manager |
 
 ---
@@ -49,7 +49,7 @@ Morning opening tasks:
 6. Confirm prior-day EOD reconciliation completed successfully
 
 Escalation triggers:
-- Any reconciliation out-of-balance → IT Systems Administrator + Compliance Officer immediately
+- Any reconciliation out-of-balance → Core Systems Administrator + Compliance Officer immediately
 - Any rate posting error → CFO notification within 2 hours
 - ACH returns exceeding normal threshold → BSA Officer notification
 ```
@@ -112,10 +112,10 @@ Overdraft processing:
 - Assess NSF/OD fees per fee schedule disclosed in Truth in Savings
 ```
 
-#### Step 4: End-of-Day Reconciliation (IT Systems Administrator + Deposit Operations Manager)
+#### Step 4: End-of-Day Reconciliation (Core Systems Administrator + Deposit Operations Manager)
 
 ```
-Activate IT Systems Administrator for EOD processing.
+Activate Core Systems Administrator for EOD processing.
 
 EOD tasks:
 1. Execute EOD processing in core system — confirm all transactions posted
@@ -126,7 +126,7 @@ EOD tasks:
 6. Generate management reports: deposit balances, new accounts, closures, rates
 7. Archive system logs per information security policy
 
-IT Systems Administrator escalation triggers:
+Core Systems Administrator escalation triggers:
 - Any GL out-of-balance → Deposit Operations Manager + CFO immediately
 - Any cybersecurity alert → IT Systems Admin + Compliance Officer within 1 hour
 - Core system performance issue → Escalate per business continuity plan
@@ -229,7 +229,7 @@ Date received: [Date]
 
 Compliance Officer actions:
 1. Verify legal sufficiency of order or levy (consult legal counsel if unclear)
-2. Notify IT Systems Administrator to apply account restriction in core system
+2. Notify Core Systems Administrator to apply account restriction in core system
 3. Do NOT notify member if law enforcement order prohibits notification (gag order)
 4. If no prohibition: Notify member of hold in compliance with applicable law
 5. Respond to requesting party within required timeframe
@@ -241,7 +241,7 @@ Deposit Operations Manager:
 - Earnings continue to accrue per normal processing
 - Document restriction in account notes with legal basis
 
-IT Systems Administrator:
+Core Systems Administrator:
 - Implement access restrictions per Compliance Officer instructions
 - Log all access to restricted account for audit trail
 ```

@@ -23,7 +23,7 @@ Operate a proactive Compliance Management System (CMS) that prevents violations 
 | Deposits | Reg E, Reg CC, Truth in Savings, Privacy/GLB | Compliance Officer |
 | BSA/AML | BSA, USA PATRIOT Act, OFAC | BSA Officer |
 | Fair Lending | ECOA, HMDA, UDAP, UDAAP | Compliance Officer |
-| Information Security | NCUA Part 748, GLBA Safeguards | IT Systems Administrator |
+| Information Security | NCUA Part 748, GLBA Safeguards | Core Systems Administrator |
 | Member Complaints | CFPB complaint management | Compliance Officer |
 | Vendor Management | Third-party risk | Compliance Officer |
 
@@ -93,10 +93,10 @@ Independence requirements:
 Timeline: Draft by January 31; approved by Supervisory Committee by March 15
 ```
 
-#### Step 1C: Information Security Risk Assessment (IT Systems Administrator)
+#### Step 1C: Information Security Risk Assessment (Core Systems Administrator)
 
 ```
-Activate IT Systems Administrator for annual information security risk assessment.
+Activate Core Systems Administrator for annual information security risk assessment.
 
 Requirement: NCUA Part 748 / GLBA Safeguards Rule
 
